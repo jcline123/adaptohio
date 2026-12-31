@@ -11,6 +11,7 @@
     ["toys-and-clothing.html", "Toys & Dolls"],
     ["clothing.html", "Clothing"],
     ["prosthetics.html", "Prosthetics & Equipment"],
+    ["made-for-gwen.html", "Things We Have Made for Gwen"],
     ["care-teams.html", "Care Teams & Providers"],
     ["books.html", "Books About Disability & Differences"],
     ["resources.html", "Support & Community Resources"],
@@ -212,3 +213,4 @@
     document.addEventListener("visibilitychange", updateAllVideos);
   }
 })();
+
