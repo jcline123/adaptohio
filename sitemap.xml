@@ -8,7 +8,7 @@
   <!-- Homepage (index.html) -->
   <url>
     <loc>https://www.adaptohio.com/</loc>
-    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <priority>1.00</priority>
   </url>
 
@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>https://www.adaptohio.com/made-for-gwen.html</loc>
-    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
@@ -94,5 +94,6 @@
   </url>
 
 </urlset>
+
 
 
